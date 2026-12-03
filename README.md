@@ -1,5 +1,11 @@
 # Monitor
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-monitor — Collect pages into a searchable local archive." width="100%">
+</p>
+<!-- visual:end -->
+
 The pages you chose to keep, with the date you kept them, searchable offline. **It does not crawl the web.**
 
 - **Demo:** https://drsamonline.github.io/app-monitor/play/index.html
