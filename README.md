@@ -81,6 +81,12 @@ node tests/ui-tests.js        # the page in jsdom — 19 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+74 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026. Five failed cleanly: a bad selector accepted (crash), matched-
 nothing looking like success (1), saved pages losing their date (1), rules lost with a broken table (1),
 a never-run rule claiming a run (1), the search dropping the date (1). The first **crashed** the suite
